@@ -1,31 +1,21 @@
 Welcome to the leetcode wiki!
 
-|Find All Duplicates in an Array|非常精妙 每一步都有用 实际把 case 种类考虑全了就好了 no double no position; double position; double no position; double position|
+|issue|thought|
 |:------:|:------:|
-|Non-decreasing Array|https://leetcode.com/problems/non-decreasing-array/solution/
-这个题可以用枚举case的思路解决
-https://leetcode.com/problems/non-decreasing-array/solution/|
-|binary search trees (BST), sometimes called ordered or sorted binary trees|    
-
+|Find All Duplicates in an Array|非常精妙 每一步都有用 实际把 case 种类考虑全了就好了 no double no position; double position; double no position; double position|
+|Non-decreasing Array|https://leetcode.com/problems/non-decreasing-array/solution/ 这个题可以用枚举case的思路解决https://leetcode.com/problems/non-decreasing-array/solution/|
+|binary search trees (BST), sometimes called ordered or sorted binary trees|
   20
     /  \
   10    30
        /  \
       5    40
-
-完全二叉树, 右树的值都会大于左树的值
-如何把一个数组变成完全二叉树(BST)|
+完全二叉树, 右树的值都会大于左树的值如何把一个数组变成完全二叉树(BST)|
 |ruby 实现栈的方法|定义一个数组 push 入栈 pop 出栈|
-|Design Instagram|https://leetcode.com/discuss/interview-question/124802/Design-Instagram/
-
-Design the backend service for instagram.
-First encountered this question at facebook.
+|Design Instagram|https://leetcode.com/discuss/interview-question/124802/Design-Instagram/Design the backend service for instagram. First encountered this question at facebook.
 My solution:
-
 Regular distribtued web server / distributed db server architecture with load balancer.
-
 Newsfeed loads partially for each user, only show recent ones first.
-
 Dedidcated servers and caching for users with very high amount of followers (not to clog server with high number of requests for same content)
 http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html|
 |Given an array of integers, return indices of the two numbers such that they add up to a specific target.
