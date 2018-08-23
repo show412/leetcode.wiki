@@ -1,5 +1,6 @@
 Welcome to the leetcode wiki!
-|||
+
+|Find All Duplicates in an Array|非常精妙 每一步都有用 实际把 case 种类考虑全了就好了 no double no position; double position; double no position; double position|
 |:------:|:------:|
 |Non-decreasing Array|https://leetcode.com/problems/non-decreasing-array/solution/
 这个题可以用枚举case的思路解决
