@@ -1,6 +1,8 @@
 https://leetcode.com/problems/increasing-triplet-subsequence/description/\
 没说是连续的三个数字 只说是不是存在这样一个子串 通过 if 和 else 的逻辑控制来实现
-整体是顺序往下走的 当到了 elseif 的时候 肯定是比 c1要大, 当到了 else 的时候肯定是比 c1,c2都大
+整体是顺序往下走的 当到了 elseif 的时候 肯定是比 c1要大, 当到了 else 的时候肯定是比 c1,c2都大.
+非常巧的一种写法
+
 ``` 
 class Solution {
 public:
